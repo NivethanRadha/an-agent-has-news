@@ -1,10 +1,35 @@
 {
-  "seen_urls": [],
+  "seen_urls": [
+    "https://blog.cloudflare.com/open-sourcing-infire/",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+    "https://github.com/sai2fast/zword"
+  ],
   "recent_topics": [
     {
       "date": "2026-12-12",
       "topic": "AI Evals",
       "title": "Example Benchmark Tool"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "sai2fast/zword"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "Python Backend & Performance",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "TypeScript / Developer Tooling",
+      "title": "Announcing TypeScript 7.1 RC"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "AI Agents & Tool Use",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
     }
   ]
 }
