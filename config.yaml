@@ -15,8 +15,10 @@ topics_of_interest:
 sources:
   rss_feeds:
     - name: Python Insider
-      url: https://blog.python.org/rss.xml
+      url: https://feedburner.com
     - name: OpenAI Blog
-      url: https://openai.com/news/rss.xml
+      url: https://openai.com
+    - name: Anthropic / Engineering
+      url: https://anthropic.com
     - name: Cloudflare Blog
-      url: https://blog.cloudflare.com/rss/
+      url: https://cloudflare.com

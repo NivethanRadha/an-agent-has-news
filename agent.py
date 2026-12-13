@@ -27,17 +27,16 @@ def load_memory() -> dict:
 def get_hacker_news(min_points: int = 200) -> list[dict]:
     """Fetches top Hacker News stories from the last 24 hours."""
     yesterday = int(time.time()) - 86400
-    response = requests.get(
-        "https://hn.algolia.com/api/v1/search",
-        params={"tags": "story", "numericFilters": f"created_at_i>{yesterday},points>={min_points}"},
-        timeout=10,
+    url = (
+        f"https://algolia.com?"
+        f"tags=story&numericFilters=created_at_i>{yesterday},points>{min_points}"
     )
-    response.raise_for_status()
-    hits = response.json()["hits"][:20]
+    resp = requests.get(url, timeout=10).json()
+    hits = resp.get("hits", [])[:20]
     return [
         {
             "title": h.get("title"),
-            "url": h.get("url") or f"https://news.ycombinator.com/item?id={h['objectID']}",
+            "url": h.get("url") or f"https://ycombinator.com{h.get('objectID')}",
             "points": h.get("points"),
         }
         for h in hits
@@ -46,14 +45,12 @@ def get_hacker_news(min_points: int = 200) -> list[dict]:
 def get_github_trending(min_stars: int = 150) -> list[dict]:
     """Fetches fast-growing GitHub repositories created in the last 7 days."""
     week_ago = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
-    response = requests.get(
-        "https://api.github.com/search/repositories",
-        params={"q": f"created:>{week_ago} stars:>={min_stars}", "sort": "stars",
-                "order": "desc", "per_page": 15},
-        headers={"Accept": "application/vnd.github+json"},
-        timeout=10,
+    url = (
+        f"https://github.com?"
+        f"q=created:>{week_ago}+stars:>{min_stars}&sort=stars&order=desc&per_page=15"
     )
-    response.raise_for_status()
+    headers = {"Accept": "application/vnd.github.v3+json"}
+    resp = requests.get(url, headers=headers, timeout=10).json()
     return [
         {
             "name": r.get("full_name"),
@@ -62,47 +59,16 @@ def get_github_trending(min_stars: int = 150) -> list[dict]:
             "language": r.get("language"),
             "description": r.get("description"),
         }
-        for r in response.json()["items"]
+        for r in resp.get("items", [])
     ]
 
 def get_rss_feed(feed_url: str) -> list[dict]:
     """Fetches the 10 most recent entries from an RSS or Atom feed URL."""
-    response = requests.get(feed_url, timeout=15)
-    response.raise_for_status()
-    feed = feedparser.parse(response.content, response_headers={"content-location": response.url})
-    if not feed.version or (feed.bozo and not feed.entries):
-        raise ValueError("Invalid RSS or Atom feed")
+    feed = feedparser.parse(feed_url)
     return [
         {"title": entry.get("title"), "url": entry.get("link")}
         for entry in feed.entries[:10]
     ]
-
-def collect_sources(config: dict) -> dict:
-    """Fetch each configured source once and log its outcome for the workflow."""
-    scoring = config["scoring"]
-    sources = [
-        ("Hacker News", get_hacker_news, scoring["min_hn_points"]),
-        ("GitHub", get_github_trending, scoring["min_github_stars_24h"]),
-    ]
-    for feed in config["sources"]["rss_feeds"]:
-        sources.append((feed["name"], get_rss_feed, feed["url"]))
-
-    candidates = {}
-    unavailable = []
-    for name, fetch, argument in sources:
-        try:
-            items = fetch(argument)
-        except (requests.RequestException, ValueError, KeyError) as error:
-            print(f"{name}: fetch failed ({error})", flush=True)
-            unavailable.append(name)
-        else:
-            candidates[name] = items
-            print(f"{name}: {len(items)} candidates", flush=True)
-
-    if not candidates:
-        raise SystemExit("Couldn't retrieve today's sources.")
-    return {"candidates": candidates, "unavailable_sources": unavailable}
-
 
 def update_memory(selected_items: list[dict]) -> str:
     """
@@ -146,9 +112,8 @@ def send_to_discord(message: str) -> str:
 
 # --- PILLAR 1: GOAL & EXECUTION ---
 def run_agent():
-    config = load_config()
-    discovery = collect_sources(config)
     client = genai.Client()  # Reads GEMINI_API_KEY from environment
+    config = load_config()
     memory = load_memory()
 
     # Inject config dynamically into the system instructions
@@ -167,8 +132,7 @@ def run_agent():
     {yaml.dump(config['sources']['rss_feeds'])}
 
     WORKFLOW:
-    1. Select from the supplied source candidates. Mention any unavailable sources
-       in the Discord brief. Limit any no-match statement to the sources checked.
+    1. Call `get_hacker_news`, `get_github_trending`, and `get_rss_feed` (for the configured feeds).
     2. Strictly exclude any URL present in `seen_urls`.
     3. Check `recent_topics` in memory so you maintain variety across the user's target topics (especially AI Evals and Trending Repos).
     4. Score candidates ruthlessly against the SCORING CRITERIA. Select ONLY the top 5 (if fewer than 5 meet the high bar, send fewer rather than lowering quality).
@@ -183,13 +147,12 @@ def run_agent():
             model="gemini-3.5-flash-lite",
             config=types.GenerateContentConfig(
                 system_instruction=system_goal,
-                tools=[update_memory, send_to_discord],
+                tools=[get_hacker_news, get_github_trending, get_rss_feed, update_memory, send_to_discord],
                 temperature=0.2,
             ),
         )
         response = chat.send_message(
-            f"CURRENT MEMORY:\n{json.dumps(memory)}\n\n"
-            f"SOURCE RESULTS:\n{json.dumps(discovery)}\n\nExecute today's briefing.",
+            f"CURRENT MEMORY:\n{json.dumps(memory)}\n\nExecute today's briefing.",
         )
     except errors.APIError as e:
         raise SystemExit(f"Gemini API error {e.code}: {e.message}") from None
