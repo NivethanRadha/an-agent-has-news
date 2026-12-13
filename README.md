@@ -11,6 +11,12 @@ I built this project to understand how an AI agent works by giving it a job I wa
 
 Curious what it picks? [Read the daily brief on Discord](https://discord.gg/rf2AdSqBq).
 
+## What an empty brief taught me
+
+One morning, the bot posted that nothing met the quality bar. Discord delivery had worked, but the scout had been asking website homepages for search results and RSS entries. **Before the agent can say it found nothing, it needs to know what it actually checked.**
+
+I switched the scout to the Hacker News and GitHub search APIs and to RSS feeds the reader could parse. Each successful fetch now logs how many candidates it returned, including zero. If one source fails, Gemini can still use the others and mention the gap in the brief. If every source fails, the workflow stops before saving any picks or posting to Discord.
+
 ## Run your own brief
 
 1. Create a virtual environment and install the dependencies.
