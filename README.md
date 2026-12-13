@@ -1,6 +1,6 @@
 # An Agent Has News
 
-Join us on Discord for a daily tech brief. Each edition picks up to five stories about AI agents, evaluations, Python, and open-source tools. Every pick comes with a link and a sentence on why it matters.
+[Join us on Discord](https://discord.gg/rf2AdSqBq) for a daily tech brief. Each edition picks up to five stories about AI agents, evaluations, Python, and open-source tools. Every pick comes with a link and a sentence on why it matters.
 
 The agent looks for stories on Hacker News, GitHub, and a handful of blogs. It remembers what it has shared so you get fresh picks.
 
