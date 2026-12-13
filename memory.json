@@ -1,9 +1,14 @@
 {
   "seen_urls": [
-    "https://blog.cloudflare.com/open-sourcing-infire/",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://github.com/liebridunin1973/meshmuse",
     "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "https://github.com/anomalyco/tear",
+    "https://github.com/sai2fast/zword",
     "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-    "https://github.com/sai2fast/zword"
+    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "https://blog.cloudflare.com/new-security-audit-skill/",
+    "https://blog.cloudflare.com/open-sourcing-infire/"
   ],
   "recent_topics": [
     {
@@ -30,6 +35,31 @@
       "date": "2026-12-13",
       "topic": "AI Agents & Tool Use",
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "AI Agents & Tool Use",
+      "title": "Introducing GPT\u20116.3 Astra"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "AI Evals",
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "anomalyco/tear"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "AI Agents & Tool Use",
+      "title": "liebridunin1973/meshmuse"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "Python Backend & Performance",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models"
     }
   ]
 }
