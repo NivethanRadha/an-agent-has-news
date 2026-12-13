@@ -1,0 +1,24 @@
+scoring:
+  min_hn_points: 200 # 120 has som noise
+  min_github_stars_24h: 150 # Minimum stars gained in last 24h for trending repos
+  strictness_rule: >
+    Reject generic AI hype, opinion pieces, and minor patch releases.
+    Prioritize architectural breakthroughs, benchmarks, developer tools, and open-source releases.
+
+topics_of_interest:
+  - AI Evals (LLM evaluation frameworks, benchmarks, red-teaming, observability)
+  - AI Agents & Tool Use (MCP, orchestration, memory architectures)
+  - MCP Evaluation & Agent Benchmarks (Inspect AI, DeepEval, Ragas, Promptfoo)
+  - Python Backend & Performance
+  - Trending Open-Source Developer Tools
+
+sources:
+  rss_feeds:
+    - name: Python Insider
+      url: https://feedburner.com
+    - name: OpenAI Blog
+      url: https://openai.com
+    - name: Anthropic / Engineering
+      url: https://anthropic.com
+    - name: Cloudflare Blog
+      url: https://cloudflare.com
