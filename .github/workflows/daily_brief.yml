@@ -2,9 +2,8 @@ name: Daily Tech Stack Agent
 
 on:
   schedule:
-    # Runs at 06:30 UTC (07:30 AM Brussels/CET) every day
     - cron: "30 6 * * *"
-  workflow_dispatch: # Lets you trigger a test run manually with 1 click
+  workflow_dispatch: # Helps pipeline troubleshoot, manual trigger
 
 permissions:
   contents: write # Allows the workflow to save updated memory.json
