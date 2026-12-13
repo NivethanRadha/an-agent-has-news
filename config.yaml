@@ -14,11 +14,10 @@ topics_of_interest:
 
 sources:
   rss_feeds:
-    - name: Python Insider
-      url: https://feedburner.com
+    - name: TypeScript Blog
+      url: https://devblogs.microsoft.com/typescript/feed/
     - name: OpenAI Blog
-      url: https://openai.com
-    - name: Anthropic / Engineering
-      url: https://anthropic.com
+      url: https://openai.com/news/rss.xml
+    # Anthropic Engineering is paused until we verify an RSS or Atom feed.
     - name: Cloudflare Blog
-      url: https://cloudflare.com
+      url: https://blog.cloudflare.com/rss/
