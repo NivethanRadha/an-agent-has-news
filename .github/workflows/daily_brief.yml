@@ -2,7 +2,7 @@ name: Daily Tech Stack Agent
 
 on:
   schedule:
-    - cron: "30 6 * * *"
+    - cron: "0 8 * * *"
   workflow_dispatch: # Helps pipeline troubleshoot, manual trigger
 
 permissions:
