@@ -1,18 +1,21 @@
 {
   "seen_urls": [
+    "https://github.com/anomalyco/tear",
     "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://blog.comma.ai/openpilot1.0/",
-    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "https://blog.cloudflare.com/open-sourcing-infire/",
-    "https://github.com/sai2fast/zword",
     "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-    "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "https://github.com/sai2fast/zword",
+    "https://github.com/liebridunin1973/meshmuse",
     "https://blog.cloudflare.com/new-security-audit-skill/",
+    "https://github.com/walidboulanouar/freefall",
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "https://blog.cloudflare.com/oidc-workers-bindings/",
     "https://github.com/tenderlove/zruby",
     "https://github.com/future-agi/omega",
-    "https://github.com/liebridunin1973/meshmuse",
-    "https://github.com/anomalyco/tear",
-    "https://github.com/walidboulanouar/freefall"
+    "https://blog.cloudflare.com/open-sourcing-infire/",
+    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "https://openai.com/index/meet-skydive",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "https://blog.comma.ai/openpilot1.0/"
   ],
   "recent_topics": [
     {
@@ -84,6 +87,26 @@
       "date": "2026-12-16",
       "topic": "Trending Open-Source Developer Tools",
       "title": "walidboulanouar/freefall"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "AI Agents & Tool Use",
+      "title": "OpenPilot 1.0"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "ACE Music V1 Flash"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Python Backend & Performance",
+      "title": "OIDC bindings for Workers"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "AI Agents & Tool Use",
+      "title": "Meet Skydive"
     }
   ]
 }
