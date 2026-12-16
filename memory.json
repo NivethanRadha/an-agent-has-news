@@ -1,14 +1,18 @@
 {
   "seen_urls": [
     "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://github.com/liebridunin1973/meshmuse",
-    "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "https://github.com/anomalyco/tear",
+    "https://blog.comma.ai/openpilot1.0/",
+    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "https://blog.cloudflare.com/open-sourcing-infire/",
     "https://github.com/sai2fast/zword",
     "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://blog.cloudflare.com/new-security-audit-skill/",
-    "https://blog.cloudflare.com/open-sourcing-infire/"
+    "https://github.com/tenderlove/zruby",
+    "https://github.com/future-agi/omega",
+    "https://github.com/liebridunin1973/meshmuse",
+    "https://github.com/anomalyco/tear",
+    "https://github.com/walidboulanouar/freefall"
   ],
   "recent_topics": [
     {
@@ -60,6 +64,26 @@
       "date": "2026-12-13",
       "topic": "Python Backend & Performance",
       "title": "Deterministic BitTorrent Infohashes for Open-Weight Models"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Python Backend & Performance",
+      "title": "ZRuby: A Ruby Implementation in Zig"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "AI Agents & Tool Use",
+      "title": "OpenPilot 1.0"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "AI Agents & Tool Use",
+      "title": "future-agi/omega"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "walidboulanouar/freefall"
     }
   ]
 }
