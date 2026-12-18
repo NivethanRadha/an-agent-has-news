@@ -1,23 +1,26 @@
 {
   "seen_urls": [
-    "https://github.com/sai2fast/zword",
-    "https://github.com/51bodila/awesome-chatgpt-trading",
-    "https://blog.cloudflare.com/oidc-workers-bindings/",
     "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "https://blog.comma.ai/openpilot1.0/",
     "https://openai.com/index/meet-skydive",
-    "https://github.com/anomalyco/tear",
+    "https://github.com/lymvista/DeskDive",
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "https://github.com/liebridunin1973/meshmuse",
+    "https://blog.cloudflare.com/open-sourcing-infire/",
+    "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "https://github.com/jonathanmuller/NoModem",
     "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
     "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+    "https://blog.comma.ai/openpilot1.0/",
     "https://blog.cloudflare.com/new-security-audit-skill/",
-    "https://github.com/walidboulanouar/freefall",
-    "https://github.com/tenderlove/zruby",
-    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-    "https://blog.cloudflare.com/open-sourcing-infire/",
+    "https://github.com/51bodila/awesome-chatgpt-trading",
+    "https://github.com/Exploit-Garbage/Plumb",
     "https://github.com/future-agi/omega",
-    "https://github.com/lymvista/DeskDive",
-    "https://github.com/liebridunin1973/meshmuse",
+    "https://github.com/anomalyco/tear",
+    "https://github.com/walidboulanouar/freefall",
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+    "https://hamel.dev/blog/posts/benchmarks/",
+    "https://github.com/sai2fast/zword",
+    "https://github.com/tenderlove/zruby",
     "https://opencode.ai/changelog/v2.6.0"
   ],
   "recent_topics": [
@@ -135,6 +138,21 @@
       "date": "2026-12-17",
       "topic": "AI Agents & Tool Use",
       "title": "51bodila/awesome-chatgpt-trading"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "AI Agents & Tool Use",
+      "title": "Exploit-Garbage/Plumb"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "NoModem \u2013 LTE on a $5 ESP32-S3"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "AI Evals",
+      "title": "Lies, Damned Lies, and AI Benchmarks"
     }
   ]
 }
