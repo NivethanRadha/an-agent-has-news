@@ -1,57 +1,36 @@
 {
   "seen_urls": [
-    "https://github.com/V3sr/chonk.cpp",
-    "https://opencode.ai/changelog/v2.6.0",
-    "https://blog.cloudflare.com/new-security-audit-skill/",
-    "https://github.com/liebridunin1973/meshmuse",
-    "https://blog.cloudflare.com/oidc-workers-bindings/",
-    "https://blog.comma.ai/openpilot1.0/",
-    "https://github.com/lymvista/DeskDive",
-    "https://github.com/tenderlove/zruby",
-    "https://github.com/Exploit-Garbage/Plumb",
-    "https://hamel.dev/blog/posts/benchmarks/",
-    "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "https://github.com/sai2fast/zword",
-    "https://github.com/anomalyco/tear",
-    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-    "https://blog.cloudflare.com/open-sourcing-infire/",
-    "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "https://openai.com/index/meet-skydive",
-    "https://github.com/walidboulanouar/freefall",
-    "https://github.com/future-agi/omega",
-    "https://github.com/anthropics/rattle",
-    "https://github.com/51bodila/awesome-chatgpt-trading",
     "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "https://github.com/liebridunin1973/meshmuse",
+    "https://hamel.dev/blog/posts/benchmarks/",
+    "https://github.com/anomalyco/tear",
+    "https://colinhacks.com/essays/typescript-content-mappers",
+    "https://openai.com/index/meet-skydive",
+    "https://blog.cloudflare.com/new-security-audit-skill/",
+    "https://blog.cloudflare.com/open-sourcing-infire/",
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-    "https://github.com/jonathanmuller/NoModem"
+    "https://github.com/Exploit-Garbage/Plumb",
+    "https://github.com/emberian/swarmholler",
+    "https://github.com/lymvista/DeskDive",
+    "https://github.com/V3sr/chonk.cpp",
+    "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "https://github.com/51bodila/awesome-chatgpt-trading",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "https://github.com/anthropics/rattle",
+    "https://lukasschwab.me/blog/gen/dont-pay-clawe-api-rates.html",
+    "https://github.com/tenderlove/zruby",
+    "https://github.com/walidboulanouar/freefall",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://opencode.ai/changelog/v2.6.0",
+    "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "https://github.com/jonathanmuller/NoModem",
+    "https://blog.comma.ai/openpilot1.0/",
+    "https://github.com/sai2fast/zword",
+    "https://github.com/future-agi/omega"
   ],
   "recent_topics": [
-    {
-      "date": "2026-12-12",
-      "topic": "AI Evals",
-      "title": "Example Benchmark Tool"
-    },
-    {
-      "date": "2026-12-13",
-      "topic": "Trending Open-Source Developer Tools",
-      "title": "sai2fast/zword"
-    },
-    {
-      "date": "2026-12-13",
-      "topic": "Python Backend & Performance",
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust"
-    },
-    {
-      "date": "2026-12-13",
-      "topic": "TypeScript / Developer Tooling",
-      "title": "Announcing TypeScript 7.1 RC"
-    },
-    {
-      "date": "2026-12-13",
-      "topic": "AI Agents & Tool Use",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
-    },
     {
       "date": "2026-12-13",
       "topic": "AI Agents & Tool Use",
@@ -176,6 +155,31 @@
       "date": "2026-12-19",
       "topic": "Trending Open-Source Developer Tools",
       "title": "jonathanmuller/NoModem"
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "AI Agents & Tool Use",
+      "title": "Don't pay Claude API rates"
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "jonathanmuller/NoModem"
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "emberian/swarmholler"
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "AI Evals",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "TypeScript / Developer Tooling",
+      "title": "TypeScript's new Content Mapper API is a big deal"
     }
   ]
 }
