@@ -1,64 +1,44 @@
 {
   "seen_urls": [
-    "https://github.com/sai2fast/zword",
-    "https://github.com/51bodila/awesome-chatgpt-trading",
-    "https://github.com/anomalyco/tear",
-    "https://colinhacks.com/essays/typescript-content-mappers",
-    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "https://opencode.ai/changelog/v2.6.0",
     "https://github.com/tenderlove/zruby",
-    "https://openai.com/index/meet-skydive",
-    "https://blog.comma.ai/openpilot1.0/",
-    "https://github.com/emberian/swarmholler",
-    "https://github.com/lymvista/DeskDive",
-    "https://openai.com/index/human-oversight-of-ai-research",
-    "https://github.com/anthropics/rattle",
-    "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "https://github.com/walidboulanouar/freefall",
-    "https://github.com/V3sr/chonk.cpp",
-    "https://openai.com/index/voyager/",
-    "https://hamel.dev/blog/posts/benchmarks/",
-    "https://blog.cloudflare.com/new-security-audit-skill/",
-    "https://lukasschwab.me/blog/gen/dont-pay-clawe-api-rates.html",
-    "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://github.com/Exploit-Garbage/Plumb",
-    "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://github.com/deepseek-ai/3fs",
-    "https://blog.cloudflare.com/open-sourcing-infire/",
-    "https://github.com/future-agi/omega",
-    "https://blog.cloudflare.com/oidc-workers-bindings/",
-    "https://github.com/liebridunin1973/meshmuse",
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "https://github.com/Sudhendra/pretrain-index",
+    "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-    "https://github.com/jonathanmuller/NoModem",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://colinhacks.com/essays/typescript-content-mappers",
+    "https://github.com/sai2fast/zword",
+    "https://github.com/liebridunin1973/meshmuse",
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+    "https://blog.cloudflare.com/oidc-workers-bindings/",
     "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-    "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    "https://github.com/future-agi/omega",
+    "https://commontraces.org/",
+    "https://lukasschwab.me/blog/gen/dont-pay-clawe-api-rates.html",
+    "https://openai.com/index/meet-skydive",
+    "https://blog.cloudflare.com/open-sourcing-infire/",
+    "https://github.com/lymvista/DeskDive",
+    "https://github.com/anthropics/rattle",
+    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "https://github.com/anomalyco/tear",
+    "https://github.com/emberian/swarmholler",
+    "https://opencode.ai/changelog/v2.6.0",
+    "https://blog.comma.ai/openpilot1.0/",
+    "https://github.com/walidboulanouar/freefall",
+    "https://github.com/deepseek-ai/3fs",
+    "https://github.com/jonathanmuller/NoModem",
+    "https://blog.cloudflare.com/new-security-audit-skill/",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://github.com/51bodila/awesome-chatgpt-trading",
+    "https://github.com/Bndrwe/bob",
+    "https://hamel.dev/blog/posts/benchmarks/",
+    "https://openai.com/index/voyager/",
+    "https://github.com/V3sr/chonk.cpp",
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
   ],
   "recent_topics": [
-    {
-      "date": "2026-12-13",
-      "topic": "Python Backend & Performance",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models"
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "Python Backend & Performance",
-      "title": "ZRuby: A Ruby Implementation in Zig"
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "AI Agents & Tool Use",
-      "title": "OpenPilot 1.0"
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "AI Agents & Tool Use",
-      "title": "future-agi/omega"
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "Trending Open-Source Developer Tools",
-      "title": "walidboulanouar/freefall"
-    },
     {
       "date": "2026-12-16",
       "topic": "AI Agents & Tool Use",
@@ -183,6 +163,31 @@
       "date": "2026-12-21",
       "topic": "Trending Open-Source Developer Tools",
       "title": "walidboulanouar/freefall"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "AI Evals",
+      "title": "Upload your agent logs to accelerate open-source LLM research"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "AI Agents & Tool Use",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "Bndrwe/bob"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "Sudhendra/pretrain-index"
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "TypeScript / Developer Tooling",
+      "title": "Announcing TypeScript 7.1"
     }
   ]
 }
