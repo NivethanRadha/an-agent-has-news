@@ -1,69 +1,49 @@
 {
   "seen_urls": [
-    "https://github.com/tenderlove/zruby",
-    "https://github.com/Exploit-Garbage/Plumb",
-    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-    "https://github.com/Sudhendra/pretrain-index",
-    "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+    "https://github.com/lymvista/DeskDive",
+    "https://blog.comma.ai/openpilot1.0/",
+    "https://github.com/V3sr/chonk.cpp",
     "https://openai.com/index/human-oversight-of-ai-research",
-    "https://colinhacks.com/essays/typescript-content-mappers",
-    "https://github.com/sai2fast/zword",
-    "https://github.com/liebridunin1973/meshmuse",
-    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
-    "https://blog.cloudflare.com/oidc-workers-bindings/",
-    "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-    "https://github.com/future-agi/omega",
-    "https://commontraces.org/",
-    "https://lukasschwab.me/blog/gen/dont-pay-clawe-api-rates.html",
+    "https://blog.cloudflare.com/autonomous-waf/",
     "https://openai.com/index/meet-skydive",
     "https://blog.cloudflare.com/open-sourcing-infire/",
-    "https://github.com/lymvista/DeskDive",
-    "https://github.com/anthropics/rattle",
-    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "https://github.com/anomalyco/tear",
+    "https://github.com/PycKamil/skyfall",
+    "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
     "https://github.com/emberian/swarmholler",
     "https://opencode.ai/changelog/v2.6.0",
-    "https://blog.comma.ai/openpilot1.0/",
-    "https://github.com/walidboulanouar/freefall",
-    "https://github.com/deepseek-ai/3fs",
-    "https://github.com/jonathanmuller/NoModem",
-    "https://blog.cloudflare.com/new-security-audit-skill/",
-    "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://github.com/51bodila/awesome-chatgpt-trading",
     "https://github.com/Bndrwe/bob",
-    "https://hamel.dev/blog/posts/benchmarks/",
+    "https://commontraces.org/",
+    "https://github.com/jonathanmuller/NoModem",
+    "https://github.com/Sudhendra/pretrain-index",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "https://github.com/anomalyco/tear",
+    "https://github.com/liebridunin1973/meshmuse",
+    "https://github.com/deepseek-ai/3fs",
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "https://github.com/Exploit-Garbage/Plumb",
+    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "https://github.com/walidboulanouar/freefall",
+    "https://github.com/anthropics/rattle",
+    "https://blog.cloudflare.com/new-security-audit-skill/",
+    "https://github.com/51bodila/awesome-chatgpt-trading",
+    "https://github.com/RitOnchain/opentick",
+    "https://github.com/sai2fast/zword",
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+    "https://github.com/tenderlove/zruby",
+    "https://colinhacks.com/essays/typescript-content-mappers",
     "https://openai.com/index/voyager/",
-    "https://github.com/V3sr/chonk.cpp",
-    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "https://mistral.ai/news/mistral-discovery/",
+    "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+    "https://hamel.dev/blog/posts/benchmarks/",
+    "https://github.com/future-agi/omega",
+    "https://lukasschwab.me/blog/gen/dont-pay-clawe-api-rates.html"
   ],
   "recent_topics": [
-    {
-      "date": "2026-12-16",
-      "topic": "AI Agents & Tool Use",
-      "title": "OpenPilot 1.0"
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "Trending Open-Source Developer Tools",
-      "title": "ACE Music V1 Flash"
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "Python Backend & Performance",
-      "title": "OIDC bindings for Workers"
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "AI Agents & Tool Use",
-      "title": "Meet Skydive"
-    },
-    {
-      "date": "2026-12-17",
-      "topic": "Python Backend & Performance",
-      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM"
-    },
     {
       "date": "2026-12-17",
       "topic": "AI Agents & Tool Use",
@@ -188,6 +168,31 @@
       "date": "2026-12-22",
       "topic": "TypeScript / Developer Tooling",
       "title": "Announcing TypeScript 7.1"
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "AI Agents & Tool Use",
+      "title": "Mistral Discovery"
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "AI Evals",
+      "title": "Verified ZDR"
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "AI Agents & Tool Use",
+      "title": "PycKamil/skyfall"
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "RitOnchain/opentick"
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "Python Backend & Performance",
+      "title": "Introducing Autonomous WAF"
     }
   ]
 }
