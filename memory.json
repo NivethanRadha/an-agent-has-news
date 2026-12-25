@@ -1,73 +1,57 @@
 {
   "seen_urls": [
-    "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://github.com/Sudhendra/pretrain-index",
-    "https://github.com/anthropics/rattle",
-    "https://github.com/tenderlove/zruby",
-    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+    "https://blog.cloudflare.com/autonomous-waf/",
     "https://github.com/qybaihe/skyphone",
-    "https://github.com/Bndrwe/bob",
-    "https://github.com/RitOnchain/opentick",
     "https://github.com/deepseek-ai/3fs",
-    "https://github.com/V3sr/chonk.cpp",
-    "https://github.com/Exploit-Garbage/Plumb",
-    "https://github.com/anomalyco/tear",
-    "https://github.com/sai2fast/zword",
-    "https://hamel.dev/blog/posts/benchmarks/",
+    "https://github.com/jonathanmuller/NoModem",
+    "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "https://mistral.ai/news/mistral-discovery/",
+    "https://github.com/anthropics/rattle",
+    "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://github.com/51bodila/awesome-chatgpt-trading",
-    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
-    "https://github.com/future-agi/omega",
+    "https://www.fermionresearch.com/research/neutrino-2/",
+    "https://danclark.org/blog/anthropic-verified-ai-guardrails",
     "https://openai.com/index/meet-skydive",
     "https://github.com/PycKamil/skyfall",
-    "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "https://github.com/jonathanmuller/NoModem",
-    "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "https://blog.comma.ai/openpilot1.0/",
-    "https://colinhacks.com/essays/typescript-content-mappers",
-    "https://openai.com/index/voyager/",
-    "https://mistral.ai/news/mistral-discovery/",
-    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-    "https://blog.cloudflare.com/tepd-disaggregation/",
-    "https://blog.cloudflare.com/oidc-workers-bindings/",
-    "https://www.fermionresearch.com/research/neutrino-2/",
-    "https://blog.cloudflare.com/new-security-audit-skill/",
-    "https://openrouter.ai/blog/announcements/verified-zdr/",
-    "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "https://github.com/emberian/swarmholler",
     "https://github.com/lymvista/DeskDive",
-    "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "https://github.com/sai2fast/zword",
+    "https://github.com/Sudhendra/pretrain-index",
+    "https://github.com/emberian/swarmholler",
+    "https://blog.comma.ai/openpilot1.0/",
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "https://github.com/tenderlove/zruby",
+    "https://colinhacks.com/essays/typescript-content-mappers",
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+    "https://github.com/V3sr/chonk.cpp",
+    "https://github.com/anomalyco/tear",
     "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "https://blog.cloudflare.com/new-security-audit-skill/",
+    "https://github.com/Exploit-Garbage/Plumb",
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+    "https://github.com/future-agi/omega",
     "https://opencode.ai/changelog/v2.6.0",
     "https://commontraces.org/",
-    "https://blog.cloudflare.com/autonomous-waf/",
-    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-    "https://github.com/walidboulanouar/freefall",
-    "https://openai.com/index/human-oversight-of-ai-research",
-    "https://lukasschwab.me/blog/gen/dont-pay-clawe-api-rates.html",
     "https://blog.cloudflare.com/open-sourcing-infire/",
-    "https://github.com/liebridunin1973/meshmuse"
+    "https://github.com/RitOnchain/opentick",
+    "https://github.com/walidboulanouar/freefall",
+    "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "https://hamel.dev/blog/posts/benchmarks/",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://github.com/liebridunin1973/meshmuse",
+    "https://blog.cloudflare.com/tepd-disaggregation/",
+    "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "https://lukasschwab.me/blog/gen/dont-pay-clawe-api-rates.html",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://calif.io/research/airdrop",
+    "https://openai.com/index/voyager/",
+    "https://github.com/Bndrwe/bob"
   ],
   "recent_topics": [
-    {
-      "date": "2026-12-18",
-      "topic": "Trending Open-Source Developer Tools",
-      "title": "NoModem \u2013 LTE on a $5 ESP32-S3"
-    },
-    {
-      "date": "2026-12-18",
-      "topic": "AI Evals",
-      "title": "Lies, Damned Lies, and AI Benchmarks"
-    },
-    {
-      "date": "2026-12-19",
-      "topic": "AI Agents & Tool Use",
-      "title": "anthropics/rattle"
-    },
-    {
-      "date": "2026-12-19",
-      "topic": "AI Evals",
-      "title": "Three bugs in Anthropic's verified Rattle parser"
-    },
     {
       "date": "2026-12-19",
       "topic": "Python Backend & Performance",
@@ -197,6 +181,26 @@
       "date": "2026-12-24",
       "topic": "AI Evals",
       "title": "A Sonnet for Another Machine"
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "AI Evals",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data"
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "Backdoor in upstream anacron since Dec 2025"
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "Python Backend & Performance",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "Python Backend & Performance",
+      "title": "A full 0-click AirDrop chain from a TLS bug"
     }
   ]
 }
