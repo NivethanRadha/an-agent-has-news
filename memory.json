@@ -1,82 +1,62 @@
 {
   "seen_urls": [
-    "https://blog.cloudflare.com/autonomous-waf/",
-    "https://github.com/qybaihe/skyphone",
-    "https://github.com/deepseek-ai/3fs",
-    "https://github.com/jonathanmuller/NoModem",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "https://mistral.ai/news/mistral-discovery/",
-    "https://github.com/anthropics/rattle",
-    "https://openrouter.ai/blog/announcements/verified-zdr/",
-    "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "https://github.com/51bodila/awesome-chatgpt-trading",
-    "https://www.fermionresearch.com/research/neutrino-2/",
     "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-    "https://openai.com/index/meet-skydive",
-    "https://github.com/PycKamil/skyfall",
+    "https://calif.io/research/airdrop",
+    "https://opencode.ai/changelog/v2.6.0",
+    "https://github.com/anthropics/rattle",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
     "https://github.com/lymvista/DeskDive",
+    "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "https://commontraces.org/",
+    "https://github.com/whstudio123/ChipCell",
+    "https://blog.cloudflare.com/autonomous-waf/",
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+    "https://github.com/V3sr/chonk.cpp",
     "https://github.com/sai2fast/zword",
+    "https://blog.cloudflare.com/new-security-audit-skill/",
+    "https://github.com/RitOnchain/opentick",
+    "https://blog.cloudflare.com/tepd-disaggregation/",
+    "https://openai.com/index/voyager/",
+    "https://github.com/liebridunin1973/meshmuse",
+    "https://github.com/thom-heinrich/piratecontextprotocol",
+    "https://openai.com/index/meet-skydive",
+    "https://blog.cloudflare.com/open-sourcing-infire/",
+    "https://github.com/PycKamil/skyfall",
+    "https://github.com/deepseek-ai/3fs",
+    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "https://github.com/future-agi/omega",
     "https://github.com/Sudhendra/pretrain-index",
     "https://github.com/emberian/swarmholler",
     "https://blog.comma.ai/openpilot1.0/",
-    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-    "https://github.com/tenderlove/zruby",
-    "https://colinhacks.com/essays/typescript-content-mappers",
-    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-    "https://github.com/V3sr/chonk.cpp",
+    "https://github.com/51bodila/awesome-chatgpt-trading",
     "https://github.com/anomalyco/tear",
-    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "https://blog.cloudflare.com/oidc-workers-bindings/",
-    "https://blog.cloudflare.com/new-security-audit-skill/",
-    "https://github.com/Exploit-Garbage/Plumb",
-    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
-    "https://github.com/future-agi/omega",
-    "https://opencode.ai/changelog/v2.6.0",
-    "https://commontraces.org/",
-    "https://blog.cloudflare.com/open-sourcing-infire/",
-    "https://github.com/RitOnchain/opentick",
-    "https://github.com/walidboulanouar/freefall",
-    "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-    "https://hamel.dev/blog/posts/benchmarks/",
-    "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "https://openai.com/index/human-oversight-of-ai-research",
-    "https://github.com/liebridunin1973/meshmuse",
-    "https://blog.cloudflare.com/tepd-disaggregation/",
-    "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "https://twitter.com/wufang40615703/status/2136311263143874671",
-    "https://lukasschwab.me/blog/gen/dont-pay-clawe-api-rates.html",
     "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://calif.io/research/airdrop",
-    "https://openai.com/index/voyager/",
-    "https://github.com/Bndrwe/bob"
+    "https://docs.inference.coop/",
+    "https://lukasschwab.me/blog/gen/dont-pay-clawe-api-rates.html",
+    "https://github.com/jonathanmuller/NoModem",
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+    "https://github.com/pingdotgg/t3os",
+    "https://github.com/qybaihe/skyphone",
+    "https://hamel.dev/blog/posts/benchmarks/",
+    "https://mistral.ai/news/mistral-discovery/",
+    "https://github.com/walidboulanouar/freefall",
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+    "https://www.fermionresearch.com/research/neutrino-2/",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "https://github.com/Exploit-Garbage/Plumb",
+    "https://github.com/Bndrwe/bob",
+    "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "https://github.com/tenderlove/zruby",
+    "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "https://colinhacks.com/essays/typescript-content-mappers"
   ],
   "recent_topics": [
-    {
-      "date": "2026-12-19",
-      "topic": "Python Backend & Performance",
-      "title": "chonk.cpp"
-    },
-    {
-      "date": "2026-12-19",
-      "topic": "Trending Open-Source Developer Tools",
-      "title": "jonathanmuller/NoModem"
-    },
-    {
-      "date": "2026-12-20",
-      "topic": "AI Agents & Tool Use",
-      "title": "Don't pay Claude API rates"
-    },
-    {
-      "date": "2026-12-20",
-      "topic": "Trending Open-Source Developer Tools",
-      "title": "jonathanmuller/NoModem"
-    },
-    {
-      "date": "2026-12-20",
-      "topic": "Trending Open-Source Developer Tools",
-      "title": "emberian/swarmholler"
-    },
     {
       "date": "2026-12-20",
       "topic": "AI Evals",
@@ -201,6 +181,31 @@
       "date": "2026-12-25",
       "topic": "Python Backend & Performance",
       "title": "A full 0-click AirDrop chain from a TLS bug"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "AI Evals",
+      "title": "Inference Cooperative"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "AI Agents & Tool Use",
+      "title": "pingdotgg/t3os"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "AI Agents & Tool Use",
+      "title": "thom-heinrich/piratecontextprotocol"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Python Backend & Performance",
+      "title": "Symbolia-Assurance/hybrid-cls-v2"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Trending Open-Source Developer Tools",
+      "title": "whstudio123/ChipCell"
     }
   ]
 }
